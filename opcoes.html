@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>opcoes</title>
+</head>
+<p>
+        <select onchange="mostrarescolha(this.value)">
+        <option value="">Uma coisa que eu vou fazer hoje</option>
+        <option value="Ir ver o jogo do galo">Ir ver o jogo do galo</option>
+        <option value="Fazer compras">Fazer compras</option>
+        <option value="Estudar">Estudar</option>
+        <option value="Procastinar">Procastinar</option>
+        </select>
+
+        <p id="resultado"></p>
+        <script>
+            function mostrarescolha(coisas) {
+                document.getElementById("resultado").innerText =
+                "Hoje você vai " + coisas;
+            }
+        </script>
+
+</body>
